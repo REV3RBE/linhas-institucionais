@@ -1,44 +1,44 @@
 {
-  "coletadoEm": "2026-11-30T21:23:18",
-  "pregaoAlvo": "2026-12-01",
+  "coletadoEm": "2026-12-05T16:31:04",
+  "pregaoAlvo": "2026-12-07",
   "avisos": [],
   "win": {
     "fonte": "B3 (boletim diario BVBG.086)",
     "simbolo": "WINZ26",
     "vencimento": "2026-12-16",
-    "dataPregao": "2026-11-30",
-    "fechamento": 179780.0,
-    "abertura": 178220.0,
-    "maxima": 179975.0,
-    "minima": 177315.0,
-    "ajuste": 179609.0,
+    "dataPregao": "2026-12-04",
+    "fechamento": 170965.0,
+    "abertura": 171160.0,
+    "maxima": 172635.0,
+    "minima": 170285.0,
+    "ajuste": 170810.0,
     "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/consultas/boletim-diario/"
   },
   "sigma": {
-    "pct": 2.0516,
-    "pts": 3688.0,
+    "pct": 2.1502,
+    "pts": 3676.0,
     "pregoes": 20
   },
   "estrutura": {
-    "max1": 179975.0,
-    "max5": 185655.0,
+    "max1": 172635.0,
+    "max5": 181295.0,
     "max20": 185655.0,
-    "min1": 177315.0,
-    "min5": 164510.0,
+    "min1": 170285.0,
+    "min5": 170285.0,
     "min20": 164510.0
   },
   "linhas": {
-    "centro": 179780.0,
-    "baseVenda": 181809.0,
-    "baseCompra": 177751.0,
-    "venda": 181810.0,
-    "compra": 177315.0,
-    "origemVenda": "Faixa de volatilidade",
-    "origemCompra": "Minima de 1 pregao",
-    "meio": 179560.0,
-    "stopPts": 1845.0,
-    "stopVenda": 183655.0,
-    "stopCompra": 175470.0,
+    "centro": 170965.0,
+    "baseVenda": 172987.0,
+    "baseCompra": 168943.0,
+    "venda": 172635.0,
+    "compra": 168945.0,
+    "origemVenda": "Maxima de 1 pregao",
+    "origemCompra": "Faixa de volatilidade",
+    "meio": 170790.0,
+    "stopPts": 1840.0,
+    "stopVenda": 174475.0,
+    "stopCompra": 167105.0,
     "kLinha": 0.55,
     "kAjuste": 0.2,
     "kStop": 0.5
@@ -61,34 +61,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-09",
-      "abertura": 170940.0,
-      "maxima": 174425.0,
-      "minima": 170515.0,
-      "fechamento": 174235.0
-    },
-    {
-      "data": "2026-11-10",
-      "abertura": 173720.0,
-      "maxima": 175350.0,
-      "minima": 172450.0,
-      "fechamento": 173305.0
-    },
-    {
-      "data": "2026-11-11",
-      "abertura": 173770.0,
-      "maxima": 174850.0,
-      "minima": 173300.0,
-      "fechamento": 173375.0
-    },
-    {
-      "data": "2026-11-12",
-      "abertura": 173165.0,
-      "maxima": 173575.0,
-      "minima": 171685.0,
-      "fechamento": 172770.0
-    },
     {
       "data": "2026-11-13",
       "abertura": 172900.0,
@@ -165,6 +137,34 @@
       "maxima": 179975.0,
       "minima": 177315.0,
       "fechamento": 179780.0
+    },
+    {
+      "data": "2026-12-01",
+      "abertura": 180500.0,
+      "maxima": 181295.0,
+      "minima": 175040.0,
+      "fechamento": 175060.0
+    },
+    {
+      "data": "2026-12-02",
+      "abertura": 175760.0,
+      "maxima": 176170.0,
+      "minima": 173435.0,
+      "fechamento": 173650.0
+    },
+    {
+      "data": "2026-12-03",
+      "abertura": 172500.0,
+      "maxima": 173925.0,
+      "minima": 170655.0,
+      "fechamento": 171875.0
+    },
+    {
+      "data": "2026-12-04",
+      "abertura": 171160.0,
+      "maxima": 172635.0,
+      "minima": 170285.0,
+      "fechamento": 170965.0
     }
   ]
 }
