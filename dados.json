@@ -1,44 +1,46 @@
 {
-  "coletadoEm": "2026-12-09T22:46:23",
-  "pregaoAlvo": "2026-12-10",
-  "avisos": [],
+  "coletadoEm": "2026-12-12T01:32:38",
+  "pregaoAlvo": "2026-12-14",
+  "avisos": [
+    "WINZ26 vence em 16/12/2026. Na rolagem, confira qual contrato tem mais volume: as linhas valem para WINZ26."
+  ],
   "win": {
     "fonte": "B3 (boletim diario BVBG.086)",
     "simbolo": "WINZ26",
     "vencimento": "2026-12-16",
-    "dataPregao": "2026-12-09",
-    "fechamento": 168570.0,
-    "abertura": 168460.0,
-    "maxima": 169880.0,
-    "minima": 167285.0,
-    "ajuste": 168598.0,
+    "dataPregao": "2026-12-11",
+    "fechamento": 165595.0,
+    "abertura": 166400.0,
+    "maxima": 167275.0,
+    "minima": 165120.0,
+    "ajuste": 165352.0,
     "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/consultas/boletim-diario/"
   },
   "sigma": {
-    "pct": 2.1177,
-    "pts": 3570.0,
+    "pct": 2.1685,
+    "pts": 3591.0,
     "pregoes": 20
   },
   "estrutura": {
-    "max1": 169880.0,
-    "max5": 173925.0,
+    "max1": 167275.0,
+    "max5": 172885.0,
     "max20": 185655.0,
-    "min1": 167285.0,
-    "min5": 166740.0,
+    "min1": 165120.0,
+    "min5": 165100.0,
     "min20": 164510.0
   },
   "linhas": {
-    "centro": 168570.0,
-    "baseVenda": 170533.0,
-    "baseCompra": 166607.0,
-    "venda": 169880.0,
-    "compra": 166740.0,
+    "centro": 165595.0,
+    "baseVenda": 167570.0,
+    "baseCompra": 163620.0,
+    "venda": 167275.0,
+    "compra": 163620.0,
     "origemVenda": "Maxima de 1 pregao",
-    "origemCompra": "Minima de 5 pregaoes",
-    "meio": 168310.0,
-    "stopPts": 1785.0,
-    "stopVenda": 171665.0,
-    "stopCompra": 164955.0,
+    "origemCompra": "Faixa de volatilidade",
+    "meio": 165450.0,
+    "stopPts": 1795.0,
+    "stopVenda": 169070.0,
+    "stopCompra": 161825.0,
     "kLinha": 0.55,
     "kAjuste": 0.2,
     "kStop": 0.5
@@ -61,20 +63,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-18",
-      "abertura": 171105.0,
-      "maxima": 171780.0,
-      "minima": 168560.0,
-      "fechamento": 168970.0
-    },
-    {
-      "data": "2026-11-19",
-      "abertura": 169870.0,
-      "maxima": 169950.0,
-      "minima": 167230.0,
-      "fechamento": 167605.0
-    },
     {
       "data": "2026-11-23",
       "abertura": 166780.0,
@@ -165,6 +153,20 @@
       "maxima": 169880.0,
       "minima": 167285.0,
       "fechamento": 168570.0
+    },
+    {
+      "data": "2026-12-10",
+      "abertura": 167305.0,
+      "maxima": 167965.0,
+      "minima": 165100.0,
+      "fechamento": 165600.0
+    },
+    {
+      "data": "2026-12-11",
+      "abertura": 166400.0,
+      "maxima": 167275.0,
+      "minima": 165120.0,
+      "fechamento": 165595.0
     }
   ]
 }
